@@ -20,6 +20,8 @@
 ## Links
 - Website: https://gloww.dev
 - Web app: https://app.gloww.dev
+- AI skin analysis: https://gloww.dev/ai-skin-analysis
+- Foundation shade guide: https://gloww.dev/blog/foundation-shade-guide
 - Guides: https://gloww.dev/blog
 - Contact: contact@gloww.dev
 

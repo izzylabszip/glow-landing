@@ -29,14 +29,14 @@ export default function ServicesPage() {
             {SERVICES.map(s => (
               <div key={s.slug} className="look look-tall">
                 <Link href={`/services/${s.slug}`} aria-label={s.name}>
-                  <Image src={pexels(s.photo, 700)} alt={s.photoAlt} fill sizes="(max-width: 640px) 50vw, 300px" />
+                  <Image src={s.photoSrc ?? pexels(s.photo, 700)} alt={s.photoAlt} fill sizes="(max-width: 640px) 50vw, 300px" />
                   <span className="look-label"><small>{s.kicker}</small>{s.name}</span>
                 </Link>
               </div>
             ))}
             <div className="look look-tall">
               <Link href="/ai-skin-analysis" aria-label="AI skin analysis">
-                <Image src={pexels('6811012', 700)} alt="Woman checking her skin" fill sizes="(max-width: 640px) 50vw, 300px" />
+                <Image src="/services/skin-analysis.webp" alt="A phone showing a free AI skin scan" fill sizes="(max-width: 640px) 50vw, 300px" />
                 <span className="look-label"><small>Free</small>AI skin analysis</span>
               </Link>
             </div>

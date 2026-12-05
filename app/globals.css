@@ -46,9 +46,9 @@
     --gold-bg: #FDF8E8;
 
     /* ── Typography ── */
-    --sans: var(--font-sans), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-    --serif: var(--font-serif), "Instrument Serif", "Times New Roman", Georgia, serif;
-    --mono: var(--font-mono), "JetBrains Mono", ui-monospace, Menlo, monospace;
+    --sans: var(--font-sans), "Playfair Display", Georgia, "Times New Roman", serif;
+    --serif: var(--sans);
+    --mono: var(--sans);
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }

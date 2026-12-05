@@ -1,13 +1,12 @@
 import type { Metadata, Viewport } from 'next'
 import Script from 'next/script'
-import { Plus_Jakarta_Sans, Instrument_Serif, JetBrains_Mono } from 'next/font/google'
+import { Playfair_Display, Great_Vibes } from 'next/font/google'
 import JsonLd from '@/components/JsonLd'
 import { APP_URL, CONTACT_EMAIL, CONTACT_TEL, DESCRIPTION, SITE_URL, TITLE } from '@/lib/site'
 import './globals.css'
 
-const sans = Plus_Jakarta_Sans({ subsets: ['latin'], weight: ['300', '400', '500', '600', '700', '800'], variable: '--font-sans', display: 'swap' })
-const serif = Instrument_Serif({ subsets: ['latin'], weight: '400', style: ['normal', 'italic'], variable: '--font-serif', display: 'swap' })
-const mono = JetBrains_Mono({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-mono', display: 'swap' })
+const script = Great_Vibes({ subsets: ['latin'], weight: '400', variable: '--font-script', display: 'swap' })
+const sans = Playfair_Display({ subsets: ['latin'], weight: ['400', '500', '600', '700', '800'], style: ['normal', 'italic'], variable: '--font-sans', display: 'swap' })
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -64,7 +63,7 @@ const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${sans.variable} ${serif.variable} ${mono.variable}`}>
+    <html lang="en" className={`${sans.variable} ${script.variable}`}>
       <body>
         <JsonLd data={siteSchema} />
         {children}

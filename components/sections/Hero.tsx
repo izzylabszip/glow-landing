@@ -3,7 +3,7 @@ import { APP_URL } from '@/lib/site'
 import { GlowMark } from '@/components/brand/GlowMark'
 import { CalendarIcon } from '@/components/brand/BeautyIcons'
 import heroStudio from '@/public/hero-studio.webp'
-import heroBanner from '@/public/hero-banner-v3.webp'
+import heroBanner from '@/public/hero-banner-v4.webp'
 import catBridal from '@/public/cats/bridal.webp'
 import catMakeup from '@/public/cats/makeup.webp'
 import catHair from '@/public/cats/hair.webp'
@@ -84,6 +84,8 @@ export default function Hero() {
           className="hero-art-img"
         />
         <span className="hero-art-logo" aria-hidden="true"><GlowMark size={100} /></span>
+        <p className="hero-art-title" aria-hidden="true">Your artist, your<br />look, <em>your glow.</em></p>
+        <p className="hero-art-tag" aria-hidden="true">Look beautiful · Feel confident · Be you</p>
         <ul className="hero-cats" aria-label="Services">
           {SERVICES.map(({ label, href, img }) => (
             <li key={label}>

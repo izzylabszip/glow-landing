@@ -11,7 +11,7 @@
 .art-kicker { display: flex; align-items: center; gap: 1.4em; font-size: 11px; font-weight: 600; letter-spacing: .34em; text-transform: uppercase; color: var(--berry); margin-bottom: 18px; }
 .art-kicker i { flex: 0 1 140px; height: 1px; background: linear-gradient(90deg, rgba(194, 24, 91, .6), transparent); }
 .art-h2 { font-family: var(--serif); font-weight: 400; font-size: var(--h2); line-height: 1; letter-spacing: -.02em; color: var(--ink); }
-.art-h2 em { display: block; font-style: italic; color: var(--berry); }
+.art-h2 em { display: block; font-style: normal; color: var(--berry); }
 .art-lead { margin-top: var(--gap); font-size: var(--lead); line-height: 1.55; color: #5b3a50; max-width: 54ch; }
 .art-lead strong { font-weight: 600; color: var(--ink); }
 

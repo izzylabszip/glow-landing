@@ -12,7 +12,7 @@
   padding: 30px 22px 56px; background: linear-gradient(180deg, #fde8ef 0%, #f9d7e4 100%); }
 .skin-kicker { font-family: var(--mono); font-size: 11px; letter-spacing: .26em; text-transform: uppercase; color: #c98aa0; margin-bottom: 14px; }
 .skin-h2 { font-family: var(--serif); font-weight: 400; font-size: var(--h2); line-height: .98; letter-spacing: -.02em; color: #2a1f24; }
-.skin-h2 em { display: block; font-style: italic; color: var(--pink); background: linear-gradient(90deg, #b3154f, #e2457f); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.skin-h2 em { display: block; font-style: normal; color: var(--pink); background: linear-gradient(90deg, #b3154f, #e2457f); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
 .skin-lead { margin-top: var(--gap); font-size: var(--lead); line-height: 1.45; color: #6f6266; max-width: 52ch; }
 .skin-pills { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: var(--gap); }
 .skin-pills li { padding: .5em 1.15em; border-radius: 999px; font-size: var(--pill); font-weight: 500; color: var(--pink);

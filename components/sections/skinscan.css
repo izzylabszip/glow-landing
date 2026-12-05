@@ -25,17 +25,17 @@
 .skin-how svg { width: 1em; height: 1em; flex: none; }
 .skin-how:hover { background: #fff; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(168, 28, 78, .14); }
 .skin-how:active { transform: scale(.97); }
-.skin-fine { display: flex; align-items: flex-start; gap: .7em; margin-top: calc(var(--gap) + 2px); font-size: var(--fine); line-height: 1.5; color: #7a6b70; max-width: 60ch; }
+.skin-fine { display: flex; align-items: flex-start; gap: .7em; margin-top: calc(var(--gap) + 2px); font-size: var(--fine); line-height: 1.5; color: #3a1230; max-width: 60ch; }
 .skin-fine svg { width: 1.9em; height: 1.9em; flex: none; color: var(--pink); }
 
 @media (min-width: 1100px) {
   .skin-img-phone { display: none; }
   .skin-img-wide { display: block; }
-  .skin-copy { position: absolute; left: 49.6%; top: 9%; width: 39%; padding: 0; background: none;
+  .skin-copy { position: absolute; left: 49.6%; top: 6.5%; width: 39%; padding: 0; background: none;
     --h2: calc(var(--u) * 5.15); --lead: max(12.5px, calc(var(--u) * 1.15)); --pill: max(11px, calc(var(--u) * 1.04));
     --btn-h: calc(var(--u) * 3.9); --btn-font: max(12.5px, calc(var(--u) * 1.12)); --fine: max(10.5px, calc(var(--u) * .92)); --gap: calc(var(--u) * 1.6); }
   .skin-kicker { font-size: max(10px, calc(var(--u) * .82)); margin-bottom: calc(var(--u) * 1.1); }
-  .skin-lead { max-width: none; }
+  .skin-lead, .skin-fine { max-width: none; }
   .skin-pills { gap: calc(var(--u) * .55); }
   .skin-cta { gap: calc(var(--u) * 1.2); }
   .skin-primary, .skin-how { min-height: max(40px, var(--btn-h)); }

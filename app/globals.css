@@ -297,7 +297,7 @@
 .banner-rule:last-child { background: linear-gradient(90deg, var(--gold), transparent); }
 .banner-title { font-family: var(--serif); font-weight: 400; font-size: 40px; line-height: .98; letter-spacing: -0.02em; color: var(--ink); max-width: 12ch; }
 .banner-title em { font-style: normal; color: var(--rose); }
-.banner-script { margin-top: 10px; font-family: var(--serif); font-style: normal; font-size: 22px; color: var(--rose-2); }
+.banner-script { margin-top: 10px; font-family: var(--serif); font-style: normal; font-size: 22px; color: var(--ink); }
 .banner-divider { display: flex; align-items: center; gap: 12px; width: min(300px, 70%); margin: 8px 0 10px; color: var(--rose); font-size: 15px; }
 .banner-divider::before, .banner-divider::after { content: ''; flex: 1; height: 1px; background: var(--ink); opacity: .35; }
 .banner-sub { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ink); }
@@ -579,4 +579,6 @@ h1 em, h2 em, h3 em { font-style: normal; }
 .hero-art-title, .hero-art-tag { position: absolute; z-index: 1; left: 24.75%; transform: translateX(-50%); margin: 0; text-align: center; white-space: nowrap; font-family: var(--serif); font-weight: 400; }
 .hero-art-title { top: 14.2%; font-size: 3.5cqw; line-height: 1.02; letter-spacing: -.02em; color: var(--ink); }
 .hero-art-title em { color: var(--rose); }
-.hero-art-tag { top: 41.2%; font-size: 1.5cqw; line-height: 1.2; color: var(--rose-2); }
+.hero-art-tag { top: 41.2%; font-size: 1.5cqw; line-height: 1.2; color: var(--ink); }
+
+.hero-art-swirl { position: absolute; z-index: 1; left: 17.5%; top: 28.55%; width: 25.5%; height: auto; pointer-events: none; }

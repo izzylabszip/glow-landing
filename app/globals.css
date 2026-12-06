@@ -578,7 +578,7 @@ h1 em, h2 em, h3 em { font-style: normal; }
 /* desktop banner: heading + tagline are live text laid over the picture, same font as every other sentence */
 .hero-art-title, .hero-art-tag { position: absolute; z-index: 1; left: 24.75%; transform: translateX(-50%); margin: 0; text-align: center; white-space: nowrap; font-family: var(--serif); font-weight: 400; }
 .hero-art-title { top: 14.2%; font-size: 3.5cqw; line-height: 1.02; letter-spacing: -.02em; color: var(--ink); }
-.hero-art-title em { color: var(--rose); }
+.hero-art-title em { font-style: normal; color: var(--rose); }
 .hero-art-tag { top: 41.2%; font-size: 1.5cqw; line-height: 1.2; color: var(--ink); }
 
 .hero-art-swirl { position: absolute; z-index: 1; left: 17.5%; top: 28.55%; width: 25.5%; height: auto; pointer-events: none; }

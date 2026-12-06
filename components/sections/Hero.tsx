@@ -5,11 +5,11 @@ import { CalendarIcon } from '@/components/brand/BeautyIcons'
 import heroStudio from '@/public/hero-studio.webp'
 import heroBanner from '@/public/hero-banner-v4.webp'
 import heroSwirl from '@/public/hero-swirl.webp'
-import catBridal from '@/public/cats/bridal.webp'
-import catMakeup from '@/public/cats/makeup.webp'
-import catHair from '@/public/cats/hair.webp'
-import catNails from '@/public/cats/nails.webp'
-import catMehendi from '@/public/cats/mehendi.webp'
+import catBridal from '@/public/cats/bridal-v2.webp'
+import catMakeup from '@/public/cats/makeup-v2.webp'
+import catHair from '@/public/cats/hair-v2.webp'
+import catNails from '@/public/cats/nails-v2.webp'
+import catMehendi from '@/public/cats/mehendi-v2.webp'
 
 // Solid berry pill: darkens, lifts, tilts its calendar icon and nudges its chevron on hover (styles: .book-btn in globals.css).
 function BookButton({ className = '' }: { className?: string }) {
@@ -93,7 +93,7 @@ export default function Hero() {
             <li key={label}>
               <a href={href} className="cat">
                 <span className="cat-icon cat-icon-art"><Image src={img} alt="" sizes="6vw" /></span>
-                <span className="cat-label">{label}</span>
+                <span className="sr-only">{label}</span>
               </a>
             </li>
           ))}
@@ -125,7 +125,7 @@ export default function Hero() {
               <li key={label}>
                 <a href={href} className="cat">
                   <span className="cat-icon cat-icon-art"><Image src={img} alt="" sizes="80px" /></span>
-                  <span className="cat-label">{label}</span>
+                  <span className="sr-only">{label}</span>
                 </a>
               </li>
             ))}

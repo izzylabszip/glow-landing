@@ -55,6 +55,18 @@ export default function BlogPostPage({ params }: PageProps) {
                 { '@type': 'ListItem', position: 3, name: post.title, item: url },
               ],
             },
+            ...(post.faq && post.faq.length
+              ? [
+                  {
+                    '@type': 'FAQPage',
+                    mainEntity: post.faq.map((f) => ({
+                      '@type': 'Question',
+                      name: f.question,
+                      acceptedAnswer: { '@type': 'Answer', text: f.answer },
+                    })),
+                  },
+                ]
+              : []),
           ],
         }}
       />

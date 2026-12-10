@@ -16,6 +16,7 @@ export interface BlogPost {
   readingTime: string
   category: string
   tags: string[]
+  faq?: { question: string; answer: string }[]
   content: string
   featured?: boolean
 }
@@ -47,6 +48,9 @@ function parsePost(filename: string): BlogPost {
     readingTime: stats.text,
     category: data.category || 'General',
     tags: data.tags || [],
+    faq: Array.isArray(data.faq)
+      ? data.faq.filter((f: { question?: unknown; answer?: unknown }) => f && f.question && f.answer).map((f: { question: unknown; answer: unknown }) => ({ question: String(f.question), answer: String(f.answer) }))
+      : [],
     content,
     featured: data.featured || false,
   }

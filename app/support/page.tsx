@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: 'Are artists verified?',
-    a: 'Yes. Every artist submits identity and professional documents, and our team reviews them before the profile is approved and shown to clients.',
+    a: 'Some are. Artists can join without an approval step. When our team has checked an artist’s government ID and beauty certificate, a Verified badge shows on their profile. We take a profile down if there is a problem.',
   },
   {
     q: 'How do I delete my account?',
@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: 'I am an artist — how do I join?',
-    a: 'Open Gloww at app.gloww.dev, sign up as an artist, then add your services and prices, your work, and your documents. Our team reviews and approves new artists.',
+    a: 'Open Gloww at app.gloww.dev, sign up as an artist, then add your services and prices, and your work. Your profile goes live as soon as you finish it. Add your ID and certificate to earn the Verified badge.',
   },
   {
     q: 'Is the skin scan a medical diagnosis?',

@@ -87,7 +87,7 @@ export default function BlogPostPage({ params }: PageProps) {
           <div className="final" style={{ marginTop: 56, padding: '48px 28px' }}>
             <p className="h3" style={{ color: '#fff', fontSize: 26, marginBottom: 10 }}>Ready for your look?</p>
             <p style={{ color: 'rgba(255,255,255,0.8)', marginBottom: 22 }}>
-              Book a verified artist near you, or take a free skin scan first.
+              Book an artist near you, or take a free skin scan first.
             </p>
             <a href={APP_URL} className="btn btn-paper btn-lg" style={{ textDecoration: 'none' }}>Open Gloww</a>
           </div>

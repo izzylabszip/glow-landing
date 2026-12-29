@@ -11,7 +11,7 @@ export const FAQS: { q: string; a: string }[] = [
   },
   {
     q: 'How are artists checked?',
-    a: 'Every artist sends identity and work documents when they join, and our team reviews them before they can take bookings. Reviews from real bookings show on each profile.',
+    a: 'Look for the Verified badge: it means our team has checked the artist’s government ID and beauty certificate. Artists can join without it. Reviews from real bookings show on each profile.',
   },
   {
     q: 'What does the AI skin scan measure?',

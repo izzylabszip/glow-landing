@@ -71,7 +71,7 @@ export default function Hero() {
   return (
     <section className="hero">
       <h1 className="sr-only">Your artist, your look, your glow.</h1>
-      <p className="sr-only">Verified beauty artists, at home or in their studio. Book makeup, hair, nails and mehendi, or try the free AI skin scan.</p>
+      <p className="sr-only">Beauty artists, at home or in their studio. Book makeup, hair, nails and mehendi, or try the free AI skin scan.</p>
 
       {/* Desktop and tablet: the designed banner (public/hero-banner.webp, 2000x683). The text is
           baked into the picture; the two buttons and the service icons are real elements laid over it. */}
@@ -118,7 +118,7 @@ export default function Hero() {
           </p>
           <p className="banner-script">Look beautiful · Feel confident · Be you</p>
           <div className="banner-divider" aria-hidden="true"><span>♥</span></div>
-          <p className="banner-sub">Verified beauty artists, at home or in their studio</p>
+          <p className="banner-sub">Beauty artists, at home or in their studio</p>
 
           <ul className="banner-services">
             {SERVICES.map(({ label, href, img }) => (

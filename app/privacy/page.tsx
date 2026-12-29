@@ -43,7 +43,7 @@ export default function PrivacyPage() {
           <h2>How we use it</h2>
           <ul>
             <li>To run your account, bookings, messages and payments</li>
-            <li>To check Artists before they can take bookings</li>
+            <li>To check the documents Artists send for the Verified badge</li>
             <li>To produce your skin scan results and keep your scan history</li>
             <li>To send booking updates and, if you allow it, notifications</li>
             <li>To keep Gloww safe, prevent fraud and fix errors</li>

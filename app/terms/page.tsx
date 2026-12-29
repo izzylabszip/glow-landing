@@ -62,7 +62,7 @@ export default function TermsPage() {
             <li>Give true information and documents, and keep your services, prices and availability up to date.</li>
             <li>Only offer services you are trained to provide, and follow good hygiene and safety practice.</li>
             <li>Treat clients with respect, and keep their personal details private.</li>
-            <li>Gloww may approve, decline or remove an Artist profile.</li>
+            <li>Artist profiles go live without an approval step. Gloww may take down or remove an Artist profile at any time.</li>
           </ul>
 
           <h2>6. The My Space skin scan</h2>

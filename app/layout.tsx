@@ -33,7 +33,7 @@ const siteSchema = {
       '@id': `${SITE_URL}/#org`,
       name: 'Gloww',
       url: SITE_URL,
-      description: 'Book verified makeup, hair, nail and mehendi artists, at home or in-studio. Plus a free AI skin scan that tracks redness, pores and spots over time.',
+      description: 'Book makeup, hair, nail and mehendi artists, at home or in-studio. Plus a free AI skin scan that tracks redness, pores and spots over time.',
       logo: `${SITE_URL}/icon.png`,
       email: CONTACT_EMAIL,
       telephone: CONTACT_TEL.slice(4),
